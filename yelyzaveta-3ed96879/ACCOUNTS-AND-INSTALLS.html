@@ -364,21 +364,21 @@ html[lang=uk] [data-l=uk],html[lang=en] [data-l=en]{display:block}
 <li><b>Коли:</b> День 0.</li>
 </ul>
 <ol>
-<li>Launcher → <b>Unreal Engine</b> → <b>Library</b> → <b>Launch</b> на плитці 5.8. Відкриється <b>Unreal Project Browser</b>.</li>
+<li>Launcher → <b>Unreal Engine</b> → <b>Library</b> → <b>Launch</b> на плитці 5.8. Відкриється <b>Unreal Project Browser</b>. Бачиш синю кнопку <b>New Project</b>? Натисни її.</li>
 <li>Ліворуч обери категорію <b>Games</b>, потім шаблон <b>Third Person</b>.</li>
 <li>Праворуч, у <b>Project Defaults</b>: <b>Blueprint</b> (не C++); <b>Target Platform</b> — Desktop; <b>Quality Preset</b> — Maximum, навіть на слабкому ПК (розділ 16); <b>Ray Tracing</b> — не чіпай.</li>
 <li><b>Project Location</b>: папка Unreal на твоєму найшвидшому диску, наприклад <code>D:\Unreal\</code>, ніколи не на Google Drive. <b>Project Name</b>: <code>IslandCourse</code>.</li>
 <li>Натисни <b>Create</b>. Перше відкриття довге (шейдери): 10–30 хвилин, на слабкому ПК — до 45–60 хвилин. Закрий зайві вкладки браузера й дочекайся.</li>
 <li>Перевірка: зелена кнопка <b>Play</b> угорі → ходи манекеном клавішами W A S D, камера — мишкою → <b>Esc</b> зупиняє гру.</li>
-<li>Увімкни плагін <b>Water</b> (додаткова частина Unreal, яка дає океани, озера й річки): <b>Edit</b> → <b>Plugins</b> → у полі пошуку введи <code>Water</code> → познач прапорець лише біля плагіна, який зветься <b>Water</b> (не Water Advanced і не Water Extras). Якщо Unreal попереджає, що це Experimental (рання версія), або просить увімкнути інші потрібні плагіни, натисни <b>Yes</b>. Потім натисни <b>Restart Now</b>.</li>
+<li>Плагін <b>Water</b> (додаткова частина Unreal, яка дає океани, озера й річки) має бути ввімкнений: <b>Edit</b> → <b>Plugins</b> → у полі пошуку введи <code>Water</code> → прокрути вниз до плагіна, який зветься <b>Water</b> (не Water Advanced і не Water Extras). В Unreal 5.8 прапорець уже стоїть: не чіпай його, бо натискання вимкне плагін. Прапорця немає? Познач його, натисни <b>Yes</b>, якщо Unreal запитає, потім <b>Restart Now</b>.</li>
 </ol>
-<p class="res">✅ <b>Вийшло, якщо:</b> манекен бігає рівнем, у <b>Content Drawer</b> (Ctrl+Space) є папка <b>LevelPrototyping</b>, а після перезапуску в <b>Edit</b> → <b>Plugins</b> біля <b>Water</b> досі позначено прапорець.</p>
+<p class="res">✅ <b>Вийшло, якщо:</b> манекен бігає рівнем, у <b>Content Drawer</b> (Ctrl+Space) є папка <b>LevelPrototyping</b>, а в <b>Edit</b> → <b>Plugins</b> біля <b>Water</b> стоїть прапорець.</p>
 <h3>Що вже є в проєкті</h3>
 <p>Для блокаутів, замінників і перевірок масштабу курс бере те, що вже є в Unreal, і безкоштовні паки з розділу 6:</p>
 <ul>
 <li><b>LevelPrototyping</b> (приходить із шаблоном Third Person): прості сірі блоки <code>SM_Cube</code>, <code>SM_ChamferCube</code>, <code>SM_Cylinder</code>, <code>SM_Plane</code>, <code>SM_Ramp</code>, <code>SM_QuarterCylinder</code> і <code>SM_QuarterCylinderOuter</code>; сіткові матеріали <code>M_PrototypeGrid</code>, <code>MI_PrototypeGrid_Gray</code> та інші; двері <code>SM_Door</code> і <code>SM_DoorFrame_Edge</code> у <code>LevelPrototyping/Interactable/Door/Meshes</code>.</li>
 <li><b>Базові форми</b>: Cube, Sphere, Cylinder, Cone і Plane у панелі <b>Place Actors</b> → <b>Shapes</b>. У Content Browser вони лежать у <code>/Engine/BasicShapes</code>, коли в його <b>Settings</b> позначено прапорець <b>Show Engine Content</b>.</li>
-<li><b>Вода</b>: плагін <b>Water</b>, який ти вмикаєш у кроці 7, додає в Place Actors <b>Water Body Lake</b>, <b>Water Body River</b> і <b>Water Body Ocean</b>. У День 29 ти будуєш ними океан, річку, озеро й водоспад.</li>
+<li><b>Вода</b>: плагін <b>Water</b> із кроку 7 додає в Place Actors <b>Water Body Lake</b>, <b>Water Body River</b> і <b>Water Body Ocean</b>. У День 29 ти будуєш ними океан, річку, озеро й водоспад.</li>
 </ul>
 <p>📁 <b>Папки в Content:</b> <code>Course/DayNN</code> — для вправ, <code>Island/…</code> — для острова. Рівень <code>L_Island</code> ти створиш у День 26. Папки з'являються за сторінками днів.</p>
 <p class="res">🆘 <b>Якщо щось не так:</b> в Unreal 4.27 папки LevelPrototyping немає: сірі блоки лежать у папці Geometry (розділ 16). В Unreal 5.8 її немає — отже, проєкт створено з іншого шаблону. Створи новий: <b>Games</b> → <b>Third Person</b>. Вікно виглядає інакше — скриншот і питання тьютору. Редактор гальмує — налаштуй його для слабкого ПК (розділ 16).</p>
@@ -404,7 +404,7 @@ html[lang=uk] [data-l=uk],html[lang=en] [data-l=en]{display:block}
 <li><b>Install to Engine</b> (плагіни).</li>
 </ul></li>
 <li>Коли завантаження закінчиться, відкрий IslandCourse → <b>Content Drawer</b>: там з'явиться нова папка паку.</li>
-<li>Пак лише у форматі FBX або glTF (кнопки Add to Project немає): на fab.com відкрий пак (або <b>My Library</b>) → <b>Download</b> (значок завантаження) → обери формат → архів збережеться в папку «Завантаження» (Downloads) → клацни його правою кнопкою → «Видобути все» (<b>Extract All</b>). В Unreal: <b>Content Drawer</b> → <b>Import</b> (або перетягни файли у вікно) → <b>Import All</b>. Імпортуй у папку дня в Content Drawer (Course/DayNN).</li>
+<li>Пак лише у форматі FBX або glTF (кнопки Add to Project немає): на fab.com відкрий пак (або <b>My Library</b>) → <b>Download</b> (значок завантаження) → обери формат → архів збережеться в папку «Завантаження» (Downloads) → клацни його правою кнопкою → «Видобути все» (<b>Extract All</b>). В Unreal: <b>Content Drawer</b> → <b>Import</b> (або перетягни файли у вікно) → <b>Import</b> (в Unreal 4.27 — <b>Import All</b>). Імпортуй у папку дня в Content Drawer (Course/DayNN).</li>
 <li>Ще один шлях — Fab всередині Unreal: меню <b>Window</b> → <b>Fab</b> (або кнопка <b>Fab</b> поруч із <b>+ Add</b> у Content Drawer) → значок <b>My Library</b> → <b>+</b> у правому нижньому куті плитки додає пак у відкритий проєкт (<a href="https://dev.epicgames.com/documentation/unreal-engine/fab-window-in-unreal-engine" target="_blank" rel="noopener">довідка Epic</a>).</li>
 </ol>
 <p class="note">🌿 <b>Poly Haven</b> — ще одне дозволене безкоштовне джерело: текстури, HDRI-небо й моделі на <a href="https://polyhaven.com" target="_blank" rel="noopener">polyhaven.com</a>, акаунт не потрібен, ліцензія CC0. Завантаж файл, імпортуй його у папку дня в Content Drawer (<code>Course/DayNN</code>) і все одно запиши рядок у <code>credits.md</code>.</p>
@@ -440,8 +440,8 @@ html[lang=uk] [data-l=uk],html[lang=en] [data-l=en]{display:block}
 <ul>
 <li>Electric Dreams немає в Fab Library: перевір, що встановлено 5.8 і що пак додано тим самим акаунтом; натисни Refresh.</li>
 <li>Мало місця: обери інший диск або звільни поточний.</li>
-<li>Редактор гальмує чи вилітає: закрий інші програми, перевір файл підкачки, знизь Scalability до Medium (<b>Settings</b> → <b>Engine Scalability Settings</b>) і постав Screen Percentage 50 % у меню Viewport Options (угорі ліворуч у вікні перегляду) — так радить Epic для слабших ПК. Потрібні DirectX 12 і свіжий драйвер відеокарти.</li>
-<li>Відеокарта на 4 ГБ або менше (наприклад, GTX 1650): відкрий проєкт-зразок один раз на Medium з <code>r.ScreenPercentage 50</code> і на цьому зупинись. У День 34 ти обереш полегшений варіант (light route, розділ 16).</li>
+<li>Редактор гальмує чи вилітає: закрий інші програми, перевір файл підкачки, знизь Scalability до Medium і постав Screen Percentage 50 % (обидва — у меню під значком спідометра над в'юпортом, <a href="#uk-s16">розділ 16</a>) — так радить Epic для слабших ПК. Потрібні DirectX 12 і свіжий драйвер відеокарти.</li>
+<li>Відеокарта на 4 ГБ або менше (наприклад, GTX 1650): відкрий проєкт-зразок один раз на Medium із Screen Percentage 50 % і на цьому зупинись. У День 34 ти обереш полегшений варіант (light route, розділ 16).</li>
 </ul>
 <a class="up" href="#uk-toc">↑ Зміст</a></div>
 
@@ -455,7 +455,7 @@ html[lang=uk] [data-l=uk],html[lang=en] [data-l=en]{display:block}
 <ol>
 <li>Відкрий <a href="https://www.blender.org/download/" target="_blank" rel="noopener">blender.org/download</a> → <b>Download Blender</b> (для Windows це інсталятор .msi, приблизно 350 МБ). Бери найновішу стабільну версію 5.x, яку показує сайт.</li>
 <li>Запусти файл → <b>Next</b> → прийми ліцензію → <b>Next</b> → <b>Install</b> → <b>Yes</b> на запит Windows → <b>Finish</b>.</li>
-<li>Відкрий Blender з меню «Пуск»: має з'явитися вітальне вікно з номером версії.</li>
+<li>Відкрий Blender з меню «Пуск»: має з'явитися вітальне вікно з номером версії. У першому вікні залиш Language: English (US) і клацни Continue.</li>
 </ol>
 <h3>Krita</h3>
 <ol start="4">
@@ -611,8 +611,8 @@ html[lang=uk] [data-l=uk],html[lang=en] [data-l=en]{display:block}
 <h3>Варіант А: Unreal 5.8 з легшими налаштуваннями</h3>
 <ol>
 <li><b>Проєкт не змінюй.</b> Quality Preset лишається Maximum (розділ 5). Не створюй проєкт із пресетом Scalable: він вимикає в самому проєкті згладжування й автоекспозицію, і тоді урок про експозицію в День 19 не збігатиметься з твоїм екраном.</li>
-<li><b>Scalability:</b> Settings → Engine Scalability Settings → <b>Medium</b>. Картинка під час роботи смикається (менше 20 кадрів/с)? Обери <b>Low</b>.</li>
-<li><b>Screen Percentage 50–75 %:</b> знайди Screen Percentage у меню Viewport Options (угорі ліворуч у в'юпорті). Не знаходиш? Відкрий консоль (клавіша ` або поле Cmd унизу ліворуч у редакторі), введи <code>r.ScreenPercentage 75</code> (або <code>50</code>) і натисни Enter. Консольну команду повторюй після кожного перезапуску Unreal.</li>
+<li><b>Scalability:</b> значок спідометра на панелі над в'юпортом (Performance &amp; Scalability) → Viewport Scalability → <b>Medium</b>. Картинка під час роботи смикається (менше 20 кадрів/с)? Обери <b>Low</b>.</li>
+<li><b>Screen Percentage 50–75 %:</b> те саме меню під значком спідометра → Screen Percentage → познач <b>Custom Override</b>. Меню закриється: відкрий його ще раз, введи 75 (або 50) у полі <b>Screen Percentage</b> і натисни Enter. Після перезапуску Unreal зазирни сюди ще раз: якщо число змінилося, постав його знову. У режимі Play працює й консольна команда <code>r.ScreenPercentage 75</code>, а у в'юпорті редактора вона нічого не змінює. Unreal 4.27: маленька стрілка вгорі ліворуч у в'юпорті → Screen Percentage.</li>
 <li><b>Менше роботи у фоні:</b> Edit → Editor Preferences, у полі пошуку введи <code>Use Less CPU</code> і познач прапорець <b>Use Less CPU when in Background</b>.</li>
 <li><b>Realtime:</b> Ctrl+R у в'юпорті вимикає й вмикає постійне оновлення картинки. Поки читаєш урок, тримай його вимкненим: ноутбук менше гріється.</li>
 <li><b>Диск і пам'ять:</b> Unreal і проєкти — на SSD. Поки компілюються шейдери, закрий браузер. Перше відкриття IslandCourse на такому ПК може тривати 45–60 хвилин.</li>
@@ -620,7 +620,7 @@ html[lang=uk] [data-l=uk],html[lang=en] [data-l=en]{display:block}
 <ul>
 <li><b>Lumen</b> (відбите світло) на Medium працює з дешевшими налаштуваннями, а відблиски показують лише те, що є на екрані. На Low Lumen вимикається, і тіньові боки виглядають пласкішими: для роботи це нормально. Для фінальних скриншотів перемкни Scalability на High, зроби скриншоти й повернись на Medium.</li>
 <li><b>Nanite</b> не вимикай: він допомагає слабкій відеокарті, а Unreal 5.8 і так вмикає його під час імпорту.</li>
-<li><b>День 24:</b> на ПК з 16 ГБ спершу збільш файл підкачки до 32 ГБ або більше (<a href="#uk-s7">розділ 7</a>, крок 1), а Electric Dreams відкривай на Medium з <code>r.ScreenPercentage 50</code>. Відеокарта на 4 ГБ або менше? У День 34 обери полегшений варіант (light route).</li>
+<li><b>День 24:</b> на ПК з 16 ГБ спершу збільш файл підкачки до 32 ГБ або більше (<a href="#uk-s7">розділ 7</a>, крок 1), а Electric Dreams відкривай на Medium із Screen Percentage 50 %. Відеокарта на 4 ГБ або менше? У День 34 обери полегшений варіант (light route).</li>
 <li><b>Острів (World Partition):</b> завантажуй лише ту ділянку, з якою працюєш. Пам'ять понад 15 ГБ? Генеруй двома половинами.</li>
 </ul>
 <h3>Варіант Б: Unreal 4.27</h3>
@@ -628,7 +628,7 @@ html[lang=uk] [data-l=uk],html[lang=en] [data-l=en]{display:block}
 <li><b>Встанови:</b> Launcher → <b>Unreal Engine</b> → <b>Library</b> → <b>+</b> біля <b>ENGINE VERSIONS</b> → клацни номер версії на новій плитці → <b>4.27</b> → <b>Install</b>. Розмір показує вікно <b>Options</b>. Unreal 5.8 можна лишити: у кожної плитки своя кнопка Launch.</li>
 <li><b>Створи проєкт:</b> <b>Launch</b> на плитці 4.27 → <b>Games</b> → <b>Next</b> → <b>Third Person</b> → <b>Next</b> → <b>Blueprint</b>, <b>Maximum Quality</b>, <b>No Starter Content</b> → папка <code>D:\Unreal\</code>, назва <code>IslandCourse</code> → <b>Create Project</b>. Уже є IslandCourse з 5.8? Обери іншу папку, наприклад <code>D:\Unreal427\</code>.</li>
 <li><b>Сірі блоки:</b> в Unreal 4.27 вони лежать у папці <b>Geometry</b> шаблону (Geometry → Meshes, наприклад 1M_Cube), а не в LevelPrototyping. Content Drawer з Unreal 5 тут — це панель Content Browser.</li>
-<li><b>Сторінки днів:</b> там, де функція відрізняється, крок має рядок «Старіший Unreal (4.27) або слабкий ПК: …» з іншим способом або з порадою пропустити цю частину. Звичні заміни: Nanite → LOD; Lumen → вимкнений Lumen або статичне (запечене) світло; World Partition → один звичайний рівень; PCG → інструмент Foliage або Procedural Foliage Spawner; Data Layers → папки чи підрівні; Substrate не потрібен.</li>
+<li><b>Сторінки днів:</b> там, де функція відрізняється, крок має рядок «Старіший Unreal (4.27) або слабкий ПК: …» з іншим способом або з порадою пропустити цю частину. Звичні заміни: Nanite → LOD; Lumen → вимкнений Lumen або статичне (запечене) світло; World Partition → один звичайний рівень (тоді виконуй рядки для 4.27, навіть в Unreal 5.8); PCG → інструмент Foliage або Procedural Foliage Spawner; Data Layers → папки чи підрівні; Substrate не потрібен.</li>
 <li><b>Electric Dreams і нові паки:</b> Electric Dreams працює лише в Unreal 5, тож у День 34 обери полегшений варіант (light route). На Fab бери паки, які пропонують версію 4.27.</li>
 </ol>
 <p class="res">✅ <b>Вийшло, якщо:</b> в'юпорт рухається достатньо плавно, щоб ставити й рухати об'єкти, а напис Compiling Shaders зник.</p>
@@ -647,7 +647,7 @@ html[lang=uk] [data-l=uk],html[lang=en] [data-l=en]{display:block}
 <li><b>Alt+Z відкриває оверлей NVIDIA</b> замість X-ray: клацни кнопку X-ray у заголовку в'юпорту (два квадрати один на одному, угорі праворуч) або зміни скорочення в налаштуваннях оверлею NVIDIA (значок шестерні).</li>
 <li><b>Коліщатко чи середню кнопку миші вимкнено</b> в програмі для миші: увімкни їх там знову. Або тягни кольорову кулю осей угорі праворуч у в'юпорті Blender, щоб обертати вид; значок руки зсуває вид, лупа наближає. Режим Emulate 3 Button Mouse (Edit → Preferences → Input) займає Alt+ліву кнопку, і виділення петлі клацанням з Alt перестає працювати. Тому куля осей — кращий запасний шлях.</li>
 <li><b>Українська розкладка.</b> Перш ніж вводити назву чи число в Blender, Unreal або Krita, перемкни клавіатуру на англійську (Win+Space). На українській розкладці клавіша ` може не відкривати кругле меню ` у Blender чи консоль Unreal. Консоль Unreal відкривається й з поля Cmd унизу ліворуч у редакторі. Десяткові дроби вводь із крапкою: <code>0.45</code>, а не 0,45.</li>
-<li><b>Меню українською.</b> Курс називає меню англійською. Blender: Edit → Preferences → Interface → Language, у групі Translate зніми прапорці Tooltips та Interface. Krita: Settings → Switch Application Language → English (якщо меню вже українською, шукай у меню налаштувань пункт про мову програми), потім перезапусти Krita.</li>
+<li><b>Меню українською.</b> Курс називає меню англійською. Blender: Редагувати → Уподобання → Інтерфейс (Edit → Preferences → Interface), у списку Мова (Language) вибери English (US). Krita: Settings → Switch Application Language → English (якщо меню вже українською, шукай у меню налаштувань пункт про мову програми), потім перезапусти Krita.</li>
 <li><b>Кліп чи скриншот не виходить:</b> <a href="#uk-s12">розділ 12</a>.</li>
 </ol>
 <p class="res">✅ <b>Вийшло, якщо:</b> своєю клавіатурою й мишею ти обертаєш вид, показуєш вид згори й усю сцену і вмикаєш X-ray.</p>
@@ -847,21 +847,21 @@ If you're under 18, show this page to a parent or guardian and sign up together 
 <li><b>When:</b> Day 0.</li>
 </ul>
 <ol>
-<li>Launcher, <b>Unreal Engine</b>, <b>Library</b>, <b>Launch</b> on the 5.8 tile. The <b>Unreal Project Browser</b> opens.</li>
+<li>Launcher, <b>Unreal Engine</b>, <b>Library</b>, <b>Launch</b> on the 5.8 tile. The <b>Unreal Project Browser</b> opens. Do you see a blue <b>New Project</b> button? Click it.</li>
 <li>On the left choose the <b>Games</b> category, then the <b>Third Person</b> template.</li>
 <li>On the right, under <b>Project Defaults</b>: <b>Blueprint</b> (not C++); <b>Target Platform</b> Desktop; <b>Quality Preset</b> Maximum, even on a weak PC (section 16); leave <b>Ray Tracing</b> as it is.</li>
 <li><b>Project Location</b>: a folder named Unreal on your fastest drive, for example <code>D:\Unreal\</code>, never on Google Drive. <b>Project Name</b>: <code>IslandCourse</code>.</li>
 <li>Click <b>Create</b>. The first opening is slow (shaders): 10 to 30 minutes, and up to 45 to 60 minutes on a weak PC. Close spare browser tabs and let it finish.</li>
 <li>Check: the green <b>Play</b> button at the top, walk the mannequin with W A S D and look with the mouse, then <b>Esc</b> to stop.</li>
-<li>Switch on the <b>Water</b> plugin (an extra part of Unreal that adds oceans, lakes and rivers): <b>Edit</b> → <b>Plugins</b> → type <code>Water</code> in the search box → tick only the plugin named <b>Water</b> (not Water Advanced or Water Extras). If Unreal warns that it is Experimental (an early version), or asks to switch on other plugins it needs, click <b>Yes</b>. Then click <b>Restart Now</b>.</li>
+<li>The <b>Water</b> plugin (an extra part of Unreal that adds oceans, lakes and rivers) must be on: <b>Edit</b> → <b>Plugins</b> → type <code>Water</code> in the search box → scroll down to the plugin named <b>Water</b> (not Water Advanced or Water Extras). In Unreal 5.8 it already has a tick: leave it, because a click switches it off. No tick? Tick it, click <b>Yes</b> if Unreal asks, then <b>Restart Now</b>.</li>
 </ol>
-<p class="res">✅ <b>It worked if:</b> the mannequin runs around the level, the <b>Content Drawer</b> (Ctrl+Space) has a <b>LevelPrototyping</b> folder, and after the restart <b>Edit</b> → <b>Plugins</b> still shows <b>Water</b> ticked.</p>
+<p class="res">✅ <b>It worked if:</b> the mannequin runs around the level, the <b>Content Drawer</b> (Ctrl+Space) has a <b>LevelPrototyping</b> folder, and <b>Edit</b> → <b>Plugins</b> shows <b>Water</b> ticked.</p>
 <h3>What the project already has</h3>
 <p>For blockouts, stand-ins and scale checks, the course uses what Unreal already has, plus the free packs in section 6:</p>
 <ul>
 <li><b>LevelPrototyping</b> (comes with the Third Person template): simple grey blocks <code>SM_Cube</code>, <code>SM_ChamferCube</code>, <code>SM_Cylinder</code>, <code>SM_Plane</code>, <code>SM_Ramp</code>, <code>SM_QuarterCylinder</code> and <code>SM_QuarterCylinderOuter</code>; grid materials <code>M_PrototypeGrid</code>, <code>MI_PrototypeGrid_Gray</code> and more; a door, <code>SM_Door</code> and <code>SM_DoorFrame_Edge</code>, in <code>LevelPrototyping/Interactable/Door/Meshes</code>.</li>
 <li><b>Basic shapes</b>: Cube, Sphere, Cylinder, Cone and Plane in the <b>Place Actors</b> panel, under <b>Shapes</b>. In the Content Browser they're in <code>/Engine/BasicShapes</code> once <b>Show Engine Content</b> is ticked in its <b>Settings</b>.</li>
-<li><b>Water</b>: the <b>Water</b> plugin you switch on in step 7 adds <b>Water Body Lake</b>, <b>Water Body River</b> and <b>Water Body Ocean</b> to Place Actors. On Day 29 you use them to build the ocean, a river, a lake and a waterfall.</li>
+<li><b>Water</b>: the <b>Water</b> plugin from step 7 adds <b>Water Body Lake</b>, <b>Water Body River</b> and <b>Water Body Ocean</b> to Place Actors. On Day 29 you use them to build the ocean, a river, a lake and a waterfall.</li>
 </ul>
 <p>📁 <b>Folders in Content:</b> <code>Course/DayNN</code> is for practice, <code>Island/…</code> is for the island. You create the level <code>L_Island</code> on Day 26. The folders appear as the day pages ask for them.</p>
 <p class="res">🆘 <b>If something goes wrong:</b> in Unreal 4.27 there is no LevelPrototyping folder: the grey blocks are in the Geometry folder (section 16). No LevelPrototyping in Unreal 5.8? Then the project was made from another template: make a new one from <b>Games</b>, <b>Third Person</b>. The window looks different? Screenshot and ask your tutor. The editor is slow? Set it up for a weak PC (section 16).</p>
@@ -887,7 +887,7 @@ If you're under 18, show this page to a parent or guardian and sign up together 
 <li><b>Install to Engine</b> (plugins).</li>
 </ul></li>
 <li>When the download finishes, open IslandCourse and the <b>Content Drawer</b>: the pack's new folder is there.</li>
-<li>Packs that only come as FBX or glTF (no Add to Project button): on fab.com open the pack (or <b>My Library</b>), click <b>Download</b> (the download icon), choose the format; the archive saves to Downloads; right-click it, <b>Extract All</b>. In Unreal: <b>Content Drawer</b>, <b>Import</b> (or drag the files into the window), <b>Import All</b>. Import into the day's Content folder (Course/DayNN).</li>
+<li>Packs that only come as FBX or glTF (no Add to Project button): on fab.com open the pack (or <b>My Library</b>), click <b>Download</b> (the download icon), choose the format; the archive saves to Downloads; right-click it, <b>Extract All</b>. In Unreal: <b>Content Drawer</b>, <b>Import</b> (or drag the files into the window), <b>Import</b> (Unreal 4.27: <b>Import All</b>). Import into the day's Content folder (Course/DayNN).</li>
 <li>Another route is Fab inside Unreal: the <b>Window</b> menu, <b>Fab</b> (or the <b>Fab</b> button next to <b>+ Add</b> in the Content Drawer), the <b>My Library</b> icon; the <b>+</b> at the bottom right of a tile adds the pack to the open project (<a href="https://dev.epicgames.com/documentation/unreal-engine/fab-window-in-unreal-engine" target="_blank" rel="noopener">Epic's help</a>).</li>
 </ol>
 <p class="note">🌿 <b>Poly Haven</b> is another allowed free source: textures, HDRI skies and models at <a href="https://polyhaven.com" target="_blank" rel="noopener">polyhaven.com</a>, no account needed, licence CC0. Download the file, import it into the day's Content folder (<code>Course/DayNN</code>) and still write a line in <code>credits.md</code>.</p>
@@ -923,8 +923,8 @@ If you're under 18, show this page to a parent or guardian and sign up together 
 <ul>
 <li>Electric Dreams isn't in Fab Library: check that 5.8 is installed and that you added the pack with the same account; click Refresh.</li>
 <li>Not enough space: pick another drive or free up this one.</li>
-<li>The editor is slow or crashes: close other programs, check the page file, set Scalability to Medium (<b>Settings</b>, <b>Engine Scalability Settings</b>) and set Screen Percentage to 50% in the Viewport Options menu (top left of the viewport), as Epic advises for lower-spec PCs. The sample needs DirectX 12 and an up-to-date graphics driver.</li>
-<li>A graphics card with 4 GB or less (for example a GTX 1650): open the sample once at Medium with <code>r.ScreenPercentage 50</code>, then stop there. On Day 34 you take the light route (section 16).</li>
+<li>The editor is slow or crashes: close other programs, check the page file, set Scalability to Medium and Screen Percentage to 50% (both in the gauge menu above the viewport, <a href="#en-s16">section 16</a>), as Epic advises for lower-spec PCs. The sample needs DirectX 12 and an up-to-date graphics driver.</li>
+<li>A graphics card with 4 GB or less (for example a GTX 1650): open the sample once at Medium with Screen Percentage at 50%, then stop there. On Day 34 you take the light route (section 16).</li>
 </ul>
 <a class="up" href="#en-toc">↑ Contents</a></div>
 
@@ -938,7 +938,7 @@ If you're under 18, show this page to a parent or guardian and sign up together 
 <ol>
 <li>Open <a href="https://www.blender.org/download/" target="_blank" rel="noopener">blender.org/download</a> and click <b>Download Blender</b> (for Windows it's an .msi installer of about 350 MB). Take the newest stable 5.x the site shows.</li>
 <li>Run the file: <b>Next</b>, accept the licence, <b>Next</b>, <b>Install</b>, <b>Yes</b> if Windows asks, <b>Finish</b>.</li>
-<li>Open Blender from the Start menu: a welcome window with the version number should appear.</li>
+<li>Open Blender from the Start menu: a welcome window with the version number should appear. In the first window leave Language on English (US) and click Continue.</li>
 </ol>
 <h3>Krita</h3>
 <ol start="4">
@@ -1094,8 +1094,8 @@ If you're under 18, show this page to a parent or guardian and sign up together 
 <h3>Choice A: Unreal 5.8 with lighter settings</h3>
 <ol>
 <li><b>Leave the project as it is.</b> Quality Preset stays Maximum (section 5). Don't create the project with the Scalable preset: it switches off anti-aliasing and auto exposure in the project itself, and then Day 19's exposure lesson won't match your screen.</li>
-<li><b>Scalability:</b> Settings → Engine Scalability Settings → <b>Medium</b>. The picture stutters while you work (under 20 frames per second)? Choose <b>Low</b>.</li>
-<li><b>Screen Percentage 50 to 75%:</b> find Screen Percentage in the Viewport Options menu (top left of the viewport). Can't find it? Open the console (the ` key, or the Cmd box at the bottom left of the editor), type <code>r.ScreenPercentage 75</code> (or <code>50</code>) and press Enter. Repeat the console command after every Unreal restart.</li>
+<li><b>Scalability:</b> the gauge icon in the bar above the viewport (Performance &amp; Scalability) → Viewport Scalability → <b>Medium</b>. The picture stutters while you work (under 20 frames per second)? Choose <b>Low</b>.</li>
+<li><b>Screen Percentage 50 to 75%:</b> the same gauge menu → Screen Percentage → tick <b>Custom Override</b>. The menu closes: open it again, type 75 (or 50) in <b>Screen Percentage</b> and press Enter. After an Unreal restart look here again: if the number has changed, set it again. In Play the console command <code>r.ScreenPercentage 75</code> works too; in the editor view it changes nothing. Unreal 4.27: the small arrow at the top left of the viewport → Screen Percentage.</li>
 <li><b>Less work in the background:</b> Edit → Editor Preferences, type <code>Use Less CPU</code> in the search box and tick <b>Use Less CPU when in Background</b>.</li>
 <li><b>Realtime:</b> Ctrl+R in the viewport switches live redrawing off and on. Keep it off while you read a lesson, so the laptop stays cool.</li>
 <li><b>Disk and memory:</b> keep Unreal and your projects on the SSD. Close the browser while shaders compile. On such a PC the first opening of IslandCourse can take 45 to 60 minutes.</li>
@@ -1103,7 +1103,7 @@ If you're under 18, show this page to a parent or guardian and sign up together 
 <ul>
 <li><b>Lumen</b> (bounced light) runs at Medium with cheaper settings, and reflections show only what's on screen. At Low, Lumen switches off and shaded sides look flatter: fine for working. For final screenshots, switch Scalability to High, take them, then go back to Medium.</li>
 <li><b>Nanite:</b> keep it on. It helps a weak graphics card, and Unreal 5.8 turns it on at import anyway.</li>
-<li><b>Day 24:</b> on a 16 GB PC, first raise the page file to 32 GB or more (<a href="#en-s7">section 7</a>, step 1), and open Electric Dreams at Medium with <code>r.ScreenPercentage 50</code>. A graphics card with 4 GB or less? Take the light route on Day 34.</li>
+<li><b>Day 24:</b> on a 16 GB PC, first raise the page file to 32 GB or more (<a href="#en-s7">section 7</a>, step 1), and open Electric Dreams at Medium with Screen Percentage at 50%. A graphics card with 4 GB or less? Take the light route on Day 34.</li>
 <li><b>Your island (World Partition):</b> load only the region you work in. Memory over 15 GB? Generate in two halves.</li>
 </ul>
 <h3>Choice B: Unreal 4.27</h3>
@@ -1111,7 +1111,7 @@ If you're under 18, show this page to a parent or guardian and sign up together 
 <li><b>Install it:</b> Launcher → <b>Unreal Engine</b> → <b>Library</b> → <b>+</b> next to <b>ENGINE VERSIONS</b> → click the version number on the new tile → <b>4.27</b> → <b>Install</b>. The <b>Options</b> window shows the size. You can keep Unreal 5.8 too: each tile has its own Launch button.</li>
 <li><b>Create the project:</b> <b>Launch</b> on the 4.27 tile → <b>Games</b> → <b>Next</b> → <b>Third Person</b> → <b>Next</b> → <b>Blueprint</b>, <b>Maximum Quality</b>, <b>No Starter Content</b> → folder <code>D:\Unreal\</code>, name <code>IslandCourse</code> → <b>Create Project</b>. Already have an IslandCourse from 5.8? Pick another folder, such as <code>D:\Unreal427\</code>.</li>
 <li><b>Grey blocks:</b> in Unreal 4.27 they're in the template's <b>Geometry</b> folder (Geometry → Meshes, for example 1M_Cube), not in LevelPrototyping. Unreal 5's Content Drawer is the Content Browser panel here.</li>
-<li><b>Day pages:</b> where a feature differs, the step has a line starting "Older Unreal (4.27) or weak PC: …" with the alternative, or a tip to skip that part. The usual swaps: Nanite → LODs; Lumen → Lumen off, or static (baked) light; World Partition → one ordinary level; PCG → the Foliage tool or the Procedural Foliage Spawner; Data Layers → folders or sublevels; Substrate isn't needed.</li>
+<li><b>Day pages:</b> where a feature differs, the step has a line starting "Older Unreal (4.27) or weak PC: …" with the alternative, or a tip to skip that part. The usual swaps: Nanite → LODs; Lumen → Lumen off, or static (baked) light; World Partition → one ordinary level (then follow the 4.27 lines, also in Unreal 5.8); PCG → the Foliage tool or the Procedural Foliage Spawner; Data Layers → folders or sublevels; Substrate isn't needed.</li>
 <li><b>Electric Dreams and newer packs:</b> Electric Dreams runs only in Unreal 5, so take the light route on Day 34. On Fab, pick packs that offer version 4.27.</li>
 </ol>
 <p class="res">✅ <b>It worked if:</b> the viewport moves smoothly enough to place and move things, and "Compiling Shaders" is gone.</p>
@@ -1130,7 +1130,7 @@ If you're under 18, show this page to a parent or guardian and sign up together 
 <li><b>Alt+Z opens the NVIDIA overlay</b> instead of X-ray: click the X-ray button in the viewport header (two overlapping squares, top right), or change the shortcut in the NVIDIA overlay's settings (the cog).</li>
 <li><b>The mouse wheel or middle button is switched off</b> in your mouse's software: switch it back on there. Or drag the coloured axis ball at the top right of Blender's viewport to orbit; the hand icon pans and the magnifier zooms. Emulate 3 Button Mouse (Edit → Preferences → Input) takes over Alt+left-drag, so Alt+click loop select stops working. That makes the axis ball the better fallback.</li>
 <li><b>A Ukrainian keyboard layout.</b> Before you type a name or a number in Blender, Unreal or Krita, switch the keyboard to English (Win+Space). On the Ukrainian layout the ` key may not open Blender's pie menu or Unreal's console. Unreal's console also opens from the Cmd box at the bottom left of the editor. Type decimals with a point: <code>0.45</code>, not 0,45.</li>
-<li><b>Menus in Ukrainian.</b> The course names menus in English. Blender: Edit → Preferences → Interface → Language, then untick Tooltips and Interface under Translate. Krita: Settings → Switch Application Language → English (if the menus are already in Ukrainian, look in the settings menu for the item about the application language), then restart Krita.</li>
+<li><b>Menus in Ukrainian.</b> The course names menus in English. Blender: Edit → Preferences → Interface (Редагувати → Уподобання → Інтерфейс), choose English (US) in the Language list (Мова). Krita: Settings → Switch Application Language → English (if the menus are already in Ukrainian, look in the settings menu for the item about the application language), then restart Krita.</li>
 <li><b>A clip or a screenshot doesn't work:</b> <a href="#en-s12">section 12</a>.</li>
 </ol>
 <p class="res">✅ <b>It worked if:</b> with your own keyboard and mouse you can orbit, show the top view and the whole scene, and turn X-ray on.</p>
