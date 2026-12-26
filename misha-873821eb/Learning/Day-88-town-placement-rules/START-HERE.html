@@ -331,7 +331,7 @@ details[open]{padding-bottom:16px}
 .files a{font-weight:600}
 @media (max-width:600px){.chart{max-width:150px}}
 </style>
-</head>
+<style>@media(max-width:700px){#app *{min-width:0;overflow-wrap:anywhere}}</style></head>
 <body><style>html[lang=en] .online-note [lang=uk],html:not([lang=en]) .online-note [lang=en]{display:none}</style><div class="online-note" style="font:600 14px/1.4 system-ui,sans-serif;padding:8px 14px;margin:0;background:#5b5bd6;color:#fff;text-align:center"><span lang="uk">Курс онлайн. Здавай роботу кнопкою «Відкрити мою папку здачі» на цій сторінці, у папку дня Day-88-town-placement-rules.</span><span lang="en">You are viewing the course online. Hand in with the Open my hand-in folder button on this page, into the day folder Day-88-town-placement-rules.</span></div>
 <div class="sea" aria-hidden="true"></div>
 <header class="topbar" id="top"></header>
@@ -480,6 +480,8 @@ function render(){const ae=document.activeElement,fid=ae&&(ae.id||(ae.getAttribu
  h+='<section class="card glass ship">'+lab(u('ship'),'ok')+'<h3 style="margin-top:0">'+u('handin')+'</h3>'+hList()+chkList()+(hasClip?'<p class="clip">'+ic('film')+'<span>'+u('clip')+'</span></p>':'')+'<h3>1 · '+u('copyR')+'</h3><p class="muted">'+u('report')+'</p><div class="row"><button class="btn ghost" onclick="cp(reportText())">'+ic('copy')+u('copyR')+'</button></div><h3>2 · '+u('ship')+'</h3>'+hf()+'<p class="muted" style="margin:12px 0 0">'+u('hNote')+'</p></section>';
  h+=qCard();h+=wk;
  h+='<nav class="nav">'+(D.prevHref?'<a class="glass" href="'+esc(D.prevHref)+'">'+kn('left')+u('prev').replace(/^←\s*/,'')+'</a>':'')+(D.nextHref?'<a class="glass nx" href="'+esc(D.nextHref)+'">'+u('next').replace(/\s*→$/,'')+kn('right')+'</a>':'')+'</nav>';
+ const examLink={5:1,7:1,10:1,11:1,15:2,20:2,22:3,30:2,36:3,38:3,39:3,40:3,43:4,55:4,56:5,57:4,59:6,60:6,77:7,92:7,98:7,107:7,110:7}[D.day];
+ if(examLink)h='<a style="display:block;background:#105a55;color:white;padding:12px;border-radius:12px;margin:12px 0" href="../../QUALIFY.html#lab'+examLink+'">'+(lang==='uk'?'Практикум та іспит':'Workshop and practical exam')+' · '+examLink+' →</a>'+h;
  document.getElementById('app').innerHTML=h;
  if(fid){let e=document.getElementById(fid);if(!e&&fid.startsWith('th-'))e=document.querySelector('[data-th="'+fid.slice(3)+'"]');if(!e&&fid.startsWith('lg-'))e=document.querySelector('.seg [lang="'+fid.slice(3)+'"]');if(e&&!e.disabled)e.focus({preventScroll:true})}}
 /* the page can be open twice, or come back with the Back button: take over what the other copy has saved, or the next tick here would write old ticks over the new ones. v counts the saves: a copy that knows less than this page, or has no such number, can't push its old ticks in here */
